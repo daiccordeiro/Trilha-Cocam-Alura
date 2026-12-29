@@ -17,11 +17,15 @@ import { CardDepoimentoComponent } from './shared/card-depoimento/card-depoiment
 import { FormBuscaComponent } from './shared/form-busca/form-busca.component';
 import { BotaoControleComponent } from './shared/botao-controle/botao-controle.component'; // Angular Material para criar modais
 import { ModalComponent } from './shared/modal/modal.component'; // Angular Material campos de entrada de data nativos
-import { DropdownUfComponent } from './shared/form-busca/dropdown-uf/dropdown-uf.component'; // Componente para exibir o dropdown de UFs no formulário de busca
+import { DropdownUfComponent } from './shared/dropdown-uf/dropdown-uf.component'; // Componente para exibir o dropdown de UFs no formulário de busca
+import { SeletorPassageiroComponent } from './shared/seletor-passageiro/seletor-passageiro.component'; // Componente para selecionar o número de passageiros no formulário de busca
+import { FormBaseComponent } from './shared/form-base/form-base.component'; // Formulário base para cadastro de usuários
 
 import { HomeComponent } from './pages/home/home.component';
 import { PromocoesComponent } from './pages/home/promocoes/promocoes.component';
 import { DepoimentosComponent } from './pages/home/depoimentos/depoimentos.component';
+import { LoginComponent } from './pages/login/login.component';
+import { CadastroComponent } from './pages/cadastro/cadastro.component';
 
 import { MatToolbarModule } from '@angular/material/toolbar'; //Angular Material Toolbar
 import { MatButtonModule } from '@angular/material/button'; //Angular Material botões
@@ -34,9 +38,10 @@ import { MatInputModule } from '@angular/material/input'; // Angular Material ca
 import { MatDatepickerModule } from '@angular/material/datepicker'; // Angular Material campos de entrada de data
 import { MatNativeDateModule } from '@angular/material/core'; // Angular Material campos de entrada de data nativos
 import { MatDialogModule } from '@angular/material/dialog'; // Angular Material para criar modais
-import { MatAutocompleteModule } from '@angular/material/autocomplete';
-import { SeletorPassageiroComponent } from './shared/seletor-passageiro/seletor-passageiro.component';
-import { LoginComponent } from './pages/login/login.component'; // Angular Material campos de entrada com autocomplete
+import { MatAutocompleteModule } from '@angular/material/autocomplete'; // Angular Material para criar campos de preenchimento automático
+import { MatRadioModule } from '@angular/material/radio'; // Angular Material para criar radio buttons
+import { MatDividerModule } from '@angular/material/divider'; // Angular Material para criar divisores de conteúdo
+import { MatCheckboxModule } from '@angular/material/checkbox'; // Angular Material para criar checkboxes
 
 @NgModule({
   declarations: [
@@ -56,7 +61,9 @@ import { LoginComponent } from './pages/login/login.component'; // Angular Mater
     DropdownUfComponent,
     DepoimentosComponent,
     SeletorPassageiroComponent,
-    LoginComponent
+    LoginComponent,
+    FormBaseComponent,
+    CadastroComponent
   ],
   imports: [
     BrowserModule,
@@ -74,6 +81,9 @@ import { LoginComponent } from './pages/login/login.component'; // Angular Mater
     MatNativeDateModule,
     MatDialogModule,
     MatAutocompleteModule,
+    MatRadioModule,
+    MatDividerModule,
+    MatCheckboxModule,
     HttpClientModule,
     ReactiveFormsModule
   ],
