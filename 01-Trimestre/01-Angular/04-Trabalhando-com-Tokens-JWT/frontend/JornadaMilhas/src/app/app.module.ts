@@ -26,6 +26,7 @@ import { PromocoesComponent } from './pages/home/promocoes/promocoes.component';
 import { DepoimentosComponent } from './pages/home/depoimentos/depoimentos.component';
 import { LoginComponent } from './pages/login/login.component';
 import { CadastroComponent } from './pages/cadastro/cadastro.component';
+import { PerfilComponent } from './pages/perfil/perfil.component'; // Angular Material para criar checkboxes
 
 import { MatToolbarModule } from '@angular/material/toolbar'; //Angular Material Toolbar
 import { MatButtonModule } from '@angular/material/button'; //Angular Material botões
@@ -63,7 +64,8 @@ import { MatCheckboxModule } from '@angular/material/checkbox'; // Angular Mater
     SeletorPassageiroComponent,
     LoginComponent,
     FormBaseComponent,
-    CadastroComponent
+    CadastroComponent,
+    PerfilComponent
   ],
   imports: [
     BrowserModule,

@@ -11,8 +11,7 @@ import { PessoaUsuaria } from '../../core/types/types';
   styleUrls: ['./cadastro.component.scss']
 })
 export class CadastroComponent {
-  perfilComponent = false;
-
+ 
   constructor(
     private formularioService: FormularioService,
     private cadastroService: CadastroService,
